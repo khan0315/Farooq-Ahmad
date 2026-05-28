@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Beautiful custom Nastaliq font classes when in Urdu view */
+.font-urdu {
+  font-family: 'Noto Nastaliq Urdu', 'Amiri', serif !important;
+  line-height: 2.2 !important;
+}
+
+/* Clean, modern scrollbars for a dashboard-like feeling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.3);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(234, 179, 8, 0.4);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(234, 179, 8, 0.7);
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(234, 179, 8, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(234, 179, 8, 0.5);
+  }
+}
+
+.glow-solar {
+  animation: pulse-glow 3s infinite;
+}
+
+/* Simulated glowing wire indicator */
+@keyframes dash {
+  to {
+    stroke-dashoffset: -40;
+  }
+}
+.wire-glow {
+  stroke-dasharray: 5;
+  animation: dash 2s linear infinite;
+}
+

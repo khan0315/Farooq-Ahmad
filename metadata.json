@@ -1,0 +1,10 @@
+{
+  "name": "Remix: Warsak Electronics Center",
+  "description": "Professional mobile management application for Warsak Electronics Center Peshawar, specializing in UPS, Inverter, Solar, and heavy appliance repairing, inventory tracking, voice notes, and billing.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
